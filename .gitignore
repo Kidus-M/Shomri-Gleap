@@ -1,0 +1,27 @@
+# Dependencies and builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+.venv/
+
+# Secrets: never commit real keys or passwords (.env.example is the template)
+.env
+.env.*
+!.env.example
+*.pem
+
+# Local data: the SQLite database, uploaded screenshots, replays and the token signing secret
+.feedback-data/
+
+# Editor and OS files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.claude/settings.local.json
+
+# Logs
+npm-debug.log*
+*.log

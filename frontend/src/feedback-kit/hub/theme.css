@@ -1,0 +1,21 @@
+/* Design tokens used by the hub pages (Tailwind v4). Import this file from the
+   host app's global stylesheet after `@import "tailwindcss";`. */
+
+@theme {
+  --color-ink: #18202f;
+  --color-ink-2: #4a5468;
+  --color-muted: #7a8396;
+  --color-line: #e4e7ee;
+  --color-canvas: #f3f5f8;
+
+  --color-pine-50: #eef7f5;
+  --color-pine-100: #d7ece7;
+  --color-pine-500: #13836f;
+  --color-pine-600: #0e6b5c;
+  --color-pine-700: #0a5649;
+  --color-pine-900: #06342c;
+
+  --color-bug: #d64545;
+  --color-idea: #b7790a;
+  --color-chat: #4f5bd5;
+}
